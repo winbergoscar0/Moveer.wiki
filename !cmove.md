@@ -1,1 +1,1 @@
-!cmove <channelid or name> @user1 @user2
+`!cmove <channelid or name> @user1 @user2`
