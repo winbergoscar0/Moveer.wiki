@@ -1,1 +1,1 @@
-![](https://previews.123rf.com/images/jameschipper/jameschipper1010/jameschipper101000003/7896261-construction-banner.jpg)
+![](https://www.charlottejcc.org/clientuploads/Under_construction_banner.jpg)
