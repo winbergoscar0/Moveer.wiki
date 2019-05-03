@@ -1,0 +1,1 @@
+!gmove <channelname> @user1 @user2
