@@ -1,1 +1,0 @@
-![](https://www.charlottejcc.org/clientuploads/Under_construction_banner.jpg)
